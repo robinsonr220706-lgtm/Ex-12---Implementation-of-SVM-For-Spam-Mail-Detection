@@ -1,0 +1,1 @@
+# Ex-12---Implementation-of-SVM-For-Spam-Mail-Detection
